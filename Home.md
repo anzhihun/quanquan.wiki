@@ -1,6 +1,6 @@
 #QuanQuan
 
-[中文](README_cn.md)
+[中文](主页)
 
 QuanQuan is a tool for teamwork. It can help us to work more easy.
 
