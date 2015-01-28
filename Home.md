@@ -1,4 +1,3 @@
-Welcome to the quanquan wiki!
 #QuanQuan
 
 [中文](README_cn.md)
