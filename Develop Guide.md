@@ -9,7 +9,7 @@
 * Don't do personal attacks and racist when discussing.
 
 #Teamwork Tools
-1. Use trello: [trello-QuanQuan](https://trello.com/b/xgsml2Nf/quanquan) to manage tasks
+1. Use trello: [trello-QuanQuan](https://trello.com/b/dYrx8gb5/quanquan) to manage tasks
 2. Use slack: [gophercn-quanquan](http://gophercn.slack.com) channel #quanquan to communicate 
 3. Use github's wiki: [quaquan-wiki](https://github.com/anzhihun/quanquan/wiki/) to store document and other information
 
